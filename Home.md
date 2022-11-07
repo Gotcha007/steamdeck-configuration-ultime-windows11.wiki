@@ -27,14 +27,6 @@ Pour la longue réponse à la question de savoir pourquoi, voir l'article en bas
 ***
 Oui, cela peut fonctionner, à condition qu'il s'agisse d'un véritable Solid State Drive avec un slot m2 et non pas d'une clé USB (ses performances seront identiques ou pires que celles de la microSD). Par contre vous devrez installer la version Windows to go si vous utilisez Windows 10.
 
-### Y a-t-il des Solid State Drives externes recommandés ?
-***
-Oui et voici une liste non exhaustive:
-
-* Samsung T7 externe
-* WD SN350
-* Groupe d'équipe Vulcan ZForce
-
 ### Comment sont les performances de jeu sous Windows par rapport à SteamOS ?
 ***
 Cela varie en fonction de nombreux facteurs (quelles sont les autres applications que vous avez incluses dans Windows en dehors de ce guide, quelle version de Windows vous utilisez, etc) mais généralement, dans les tests de la communauté, les performances des benchmarks sont similaires, voire légèrement meilleures, que celles de leurs homologues sous SteamOS. Certains jeux peuvent s'exécuter plus rapidement dans SteamOS grâce à des shaders pré-cachés, mais vous pouvez également implémenter cela en utilisant quelque chose comme DXVK dans Windows.
