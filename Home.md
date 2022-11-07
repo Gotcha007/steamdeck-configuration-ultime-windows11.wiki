@@ -87,3 +87,15 @@ Pour nous il y a trois problèmes majeurs :
 * **Votre goulot d'étranglement sera toujours votre microSD**. Les SSD ont un grande mémoire cache pour stocker les données avant qu'elles ne soient écrites de façon permanente, les microSD ont une mémoire cache beaucoup plus petite. C'est en partie la raison pour laquelle leurs performances sont moins bonnes. De plus, ils sont intrinsèquement mauvaises dans les processus de lecture/écriture aléatoires, que Windows utilise fréquemment. Vous pourrez peut-être vous " débrouiller " et avoir une expérience assez stable (au mieux), mais sachez que vous limiterez généralement les performances de jeu de votre SteamDeck si vous jouez à des jeux récents/exigeants.
 
 Vous trouverez ci-dessous quelques tests de performances techniques réalisés à l'aide de CrystalDiskMark.
+
+Disque SSD interne
+![](https://github.com/Gotcha007/steamdeck-configuraton-ultime-windows11/blob/main/images/home/crystaldiskmark-internal-SSD.JPG)
+
+Disque SSD externe via un hub USB-C
+![](https://github.com/Gotcha007/steamdeck-configuraton-ultime-windows11/blob/main/images/home/crystaldiskmark-external-SSD.JPG)
+
+Carte SD interne
+![](https://github.com/Gotcha007/steamdeck-configuraton-ultime-windows11/blob/main/images/home/crystaldiskmark-internal-sd.png)
+
+Carte SD externe via hub USB-C
+![](https://github.com/Gotcha007/steamdeck-configuraton-ultime-windows11/blob/main/images/home/crystaldiskmark-external-SD.JPG)
