@@ -17,7 +17,7 @@ Nous ne pouvons pas recommander une version personnalisée de Windows avec un 'd
 * Les versions personnalisées de Windows que vous pouvez télécharger violent les conditions de redistribution de Microsoft.
 * Elles laissent souvent de côté des fonctionnalités importantes dont vous pourriez avoir besoin plus tard, ou peuvent causer des problèmes inattendus de compatibilité avec les jeux, ce qui rend difficile le dépannage du problème exact.
 
-### YouTube Tutorial for Dual Boot
+### Tuto YouTube pour Dual Boot
 ***
 * **NOTE** : vous aurez besoin d'au moins 1 clé USB (le tutoriel en utilise 2, une pour G-Parted et une pour Windows, mais vous pourriez utiliser 1 clé et compléter la partie G-Parted du tutoriel, puis flasher Windows après) -- et vous devriez utiliser une souris et un clavier connectés au SteamDeck, ou vous allez avoir du mal à ajuster la taille de la partition :
 [Dual boot facile de Steam OS et Windows 11](https://www.youtube.com/watch?v=4oHFMiJ-2bY) (en anglais pour le moment)
