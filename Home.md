@@ -22,7 +22,7 @@ Il y a cependant quelques raisons pour lesquelles Windows 11 a été choisi :
 ***
 Nous ne pouvons pas recommander l'utilisation d'une microSD pour le système d'exploitation Windows (vous pouvez bien sûr utiliser une microSD pour le stockage des jeux).
 
-Pour la longue réponse à la question de savoir pourquoi, voir l'article en bas de cette page ([ou ici même](https://github.com/Gotcha007/steamdeck-configuration-ultime-windows11/wiki#pourquoi-tourner-windows-sur-une-microsd-est-une-mauvaise-id%C3%A9e)) : Pourquoi tourner Wdinwos sur une carte microSD est une mauvaise idée.
+Pour la longue réponse à la question de savoir pourquoi, voir l'article en bas de cette page ([ou ici même](https://github.com/Gotcha007/steamdeck-configuration-ultime-windows11/wiki#pourquoi-tourner-windows-sur-une-microsd-est-une-mauvaise-id%C3%A9e)) : Pourquoi tourner Windows sur une carte microSD est une mauvaise idée.
 
 ### Qu'en est-il d'un Solid State Drive externe ?
 ***
