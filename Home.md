@@ -1,4 +1,4 @@
-[![](https://github.com/Gotcha007/steamdeck-configuraton-ultime-windows11/blob/main/images/Psteam-deck-white-1-2-1-3.svg)](https://puissancesteamdeck.com/)
+[![](https://github.com/Gotcha007/steamdeck-configuration-ultime-windows11/blob/main/images/Psteam-deck-white-1-2-1-3.svg)](https://puissancesteamdeck.com/)
 ## VEUILLEZ LIRE AVANT DE POURSUIVRE !
 
 ### Avis de non-responsabilité : VEUILLEZ LIRE
@@ -22,7 +22,7 @@ Il y a cependant quelques raisons pour lesquelles Windows 11 a été choisi :
 ***
 Nous ne pouvons pas recommander l'utilisation d'une microSD pour le système d'exploitation Windows (vous pouvez bien sûr utiliser une microSD pour le stockage des jeux).
 
-Pour la longue réponse à la question de savoir pourquoi, voir l'article en bas de cette page ([ou ici même](https://github.com/Gotcha007/steamdeck-configuraton-ultime-windows11/wiki#pourquoi-tourner-windows-sur-une-microsd-est-une-mauvaise-id%C3%A9e)) : Pourquoi tourner Wdinwos sur une carte microSD est une mauvaise idée.
+Pour la longue réponse à la question de savoir pourquoi, voir l'article en bas de cette page ([ou ici même](https://github.com/Gotcha007/steamdeck-configuration-ultime-windows11/wiki#pourquoi-tourner-windows-sur-une-microsd-est-une-mauvaise-id%C3%A9e)) : Pourquoi tourner Wdinwos sur une carte microSD est une mauvaise idée.
 
 ### Qu'en est-il d'un Solid State Drive externe ?
 ***
@@ -91,16 +91,16 @@ Vous trouverez ci-dessous quelques tests de performances techniques réalisés �
 
 Disque SSD interne
 
-![](https://github.com/Gotcha007/steamdeck-configuraton-ultime-windows11/blob/main/images/home/crystaldiskmark-internal-SSD.JPG)
+![](https://github.com/Gotcha007/steamdeck-configuration-ultime-windows11/blob/main/images/home/crystaldiskmark-internal-SSD.JPG)
 
 Disque SSD externe via un hub USB-C
 
-![](https://github.com/Gotcha007/steamdeck-configuraton-ultime-windows11/blob/main/images/home/crystaldiskmark-external-SSD.JPG)
+![](https://github.com/Gotcha007/steamdeck-configuration-ultime-windows11/blob/main/images/home/crystaldiskmark-external-SSD.JPG)
 
 Carte SD interne
 
-![](https://github.com/Gotcha007/steamdeck-configuraton-ultime-windows11/blob/main/images/home/crystaldiskmark-internal-sd.png)
+![](https://github.com/Gotcha007/steamdeck-configuration-ultime-windows11/blob/main/images/home/crystaldiskmark-internal-sd.png)
 
 Carte SD externe via hub USB-C
 
-![](https://github.com/Gotcha007/steamdeck-configuraton-ultime-windows11/blob/main/images/home/crystaldiskmark-external-SD.JPG)
+![](https://github.com/Gotcha007/steamdeck-configuration-ultime-windows11/blob/main/images/home/crystaldiskmark-external-SD.JPG)
